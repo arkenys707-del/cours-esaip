@@ -1,4 +1,4 @@
-# Mes cours ESAIP – Fiches de révision
+# Mes cours Java – Fiches de révision
 
 ## C'est quoi, ce dépôt ?
 
@@ -101,7 +101,3 @@ Vue.createApp({
 
 ### Pour la suite
 Créer un projet avec Vite (`npm create vue@latest`), ajouter Vue Router pour gérer plusieurs pages, Pinia pour partager des données entre composants, et découvrir l'API Composition.
-
----
-
-*Fiches réalisées par Allison LE MORVAN FEKETE.*
